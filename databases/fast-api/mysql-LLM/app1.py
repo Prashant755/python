@@ -51,7 +51,7 @@ try:
     print("\nDatabase records fetched successfully!")
 
     # Ask question
-    question = "Update the course to Suchdava-Science for Maanit Singh and Lipika Singh."
+    question = "get all students who are enrolled in the 'devops' course "
 
     # Send data to Groq LLM
     chat_completion = client.chat.completions.create(
